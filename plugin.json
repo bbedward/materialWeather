@@ -1,0 +1,19 @@
+{
+    "id": "materialWeather",
+    "name": "Material Weather",
+    "description": "Android Material You 3 styled weather widget with current conditions, forecasts, and dynamic shapes",
+    "version": "1.0.0",
+    "license": "GNU",
+    "author": "Samir Thakuri",
+    "icon": "partly_cloudy_day",
+    "firstParty": true,
+    "type": "desktop",
+    "capabilities": ["desktop-widget", "weather"],
+    "component": "./MaterialWeather.qml",
+    "settings": "./MaterialWeatherSettings.qml",
+    "requires_dms": ">=1.2.0",
+    "permissions": [
+        "settings_read",
+        "settings_write"
+    ]
+}
